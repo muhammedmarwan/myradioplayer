@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R1</title>
+    <link rel="icon" href="img/icon.jpg">
+    <link rel="stylesheet" href="button.css">
+</head>
+<body>
+    <video autoplay muted loop id="myVideo">
+        <source src="vid/back2.mp4" type="video/mp4">
+      </video>
+      <center>
+    <video controls autoplay name="media">
+      <source src="http://stream-153.zeno.fm/y8tqsny0cinuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5OHRxc255MGNpbnV2IiwiaG9zdCI6InN0cmVhbS0xNTMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IktoMk1EVGtKUUFhSzJXbFFJZXVWYUEiLCJpYXQiOjE3MjU5Nzk0MzIsImV4cCI6MTcyNTk3OTQ5Mn0.y903RDvSTiFyawuw_Ecbriq4Pnhn-uGXnzKKDnjOmLg" type="audio/mpeg">
+    </video>
+    <div class="content">
+      <h1>RADIO STATION 1</h1>
+      <a href="index.html"><button class="button button2">BACK</button></a>
+      <p>&copy; 2021 StalinZ<br>_V4.0</p>
+    </div>
+    </center>
+        <style>
+            * {
+              box-sizing: border-box;
+            }
+            
+            body {
+              margin: 0;
+              font-family: Arial;
+              font-size: 17px;
+            }
+            
+            #myVideo {
+              position: fixed;
+              right: 0;
+              bottom: 0;
+              min-width: 100%; 
+              min-height: 100%;
+            }
+            
+            .content {
+              position: fixed;
+              bottom: 0;
+              background: rgba(0, 0, 0, 0.5);
+              color: #f1f1f1;
+              width: 100%;
+              padding: 20px;
+            }
+            
+            #myBtn {
+              width: 200px;
+              font-size: 18px;
+              padding: 10px;
+              border: none;
+              background: #000;
+              color: #fff;
+              cursor: pointer;
+            }
+            
+            #myBtn:hover {
+              background: #ddd;
+              color: black;
+            }
+            </style>
+            <script>
+                var video = document.getElementById("myVideo");
+                var btn = document.getElementById("myBtn");
+                
+                function myFunction() {
+                  if (video.paused) {
+                    video.play();
+                    btn.innerHTML = "Pause";
+                  } else {
+                    video.pause();
+                    btn.innerHTML = "Play";
+                  }
+                }
+                document.addEventListener('contextmenu', event => event.preventDefault());
+        document.addEventListener('keydown', event => {
+        if (event.keyCode === 123 || (event.ctrlKey && event.shiftKey && event.keyCode === 73)) {
+        event.preventDefault();
+         }
+        });
+            </script>
+</body>
+</html>
